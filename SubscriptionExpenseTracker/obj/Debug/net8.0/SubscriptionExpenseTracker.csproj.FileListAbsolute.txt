@@ -1,0 +1,14 @@
+C:\Users\Jeff\source\repos\SubscriptionExpenseTracker\SubscriptionExpenseTracker\obj\Debug\net8.0\SubscriptionExpenseTracker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jeff\source\repos\SubscriptionExpenseTracker\SubscriptionExpenseTracker\obj\Debug\net8.0\SubscriptionExpenseTracker.AssemblyInfoInputs.cache
+C:\Users\Jeff\source\repos\SubscriptionExpenseTracker\SubscriptionExpenseTracker\obj\Debug\net8.0\SubscriptionExpenseTracker.AssemblyInfo.cs
+C:\Users\Jeff\source\repos\SubscriptionExpenseTracker\SubscriptionExpenseTracker\obj\Debug\net8.0\SubscriptionExpenseTracker.csproj.CoreCompileInputs.cache
+C:\Users\Jeff\source\repos\SubscriptionExpenseTracker\SubscriptionExpenseTracker\bin\Debug\net8.0\SubscriptionExpenseTracker.exe
+C:\Users\Jeff\source\repos\SubscriptionExpenseTracker\SubscriptionExpenseTracker\bin\Debug\net8.0\SubscriptionExpenseTracker.deps.json
+C:\Users\Jeff\source\repos\SubscriptionExpenseTracker\SubscriptionExpenseTracker\bin\Debug\net8.0\SubscriptionExpenseTracker.runtimeconfig.json
+C:\Users\Jeff\source\repos\SubscriptionExpenseTracker\SubscriptionExpenseTracker\bin\Debug\net8.0\SubscriptionExpenseTracker.dll
+C:\Users\Jeff\source\repos\SubscriptionExpenseTracker\SubscriptionExpenseTracker\bin\Debug\net8.0\SubscriptionExpenseTracker.pdb
+C:\Users\Jeff\source\repos\SubscriptionExpenseTracker\SubscriptionExpenseTracker\obj\Debug\net8.0\SubscriptionExpenseTracker.dll
+C:\Users\Jeff\source\repos\SubscriptionExpenseTracker\SubscriptionExpenseTracker\obj\Debug\net8.0\refint\SubscriptionExpenseTracker.dll
+C:\Users\Jeff\source\repos\SubscriptionExpenseTracker\SubscriptionExpenseTracker\obj\Debug\net8.0\SubscriptionExpenseTracker.pdb
+C:\Users\Jeff\source\repos\SubscriptionExpenseTracker\SubscriptionExpenseTracker\obj\Debug\net8.0\SubscriptionExpenseTracker.genruntimeconfig.cache
+C:\Users\Jeff\source\repos\SubscriptionExpenseTracker\SubscriptionExpenseTracker\obj\Debug\net8.0\ref\SubscriptionExpenseTracker.dll

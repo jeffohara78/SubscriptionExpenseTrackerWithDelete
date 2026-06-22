@@ -1,0 +1,26 @@
+[
+  {
+    "Id": 1001,
+    "Name": "Peacock",
+    "Category": "Streaming",
+    "RenewalFrequency": "Monthly",
+    "PriorityLevel": "Cancel Candidate",
+    "Status": "",
+    "Cost": 20,
+    "IsEssential": false,
+    "IsUsedOften": false,
+    "DateAdded": "2026-06-22T14:39:14.3120864-07:00"
+  },
+  {
+    "Id": 1002,
+    "Name": "Hulu",
+    "Category": "Streaming",
+    "RenewalFrequency": "Monthly",
+    "PriorityLevel": "Keep",
+    "Status": "",
+    "Cost": 15,
+    "IsEssential": true,
+    "IsUsedOften": true,
+    "DateAdded": "2026-06-22T14:39:48.9185286-07:00"
+  }
+]
